@@ -1,25 +1,30 @@
-<h1 align="center">Hola, soy Cristofer Alfaro 👋</h1>
-<h3 align="center">Full Stack Developer · Angular 19 · .NET 9 · Node.js 20 · GCP · Azure DevOps</h3>
+<h1 align="center">Cristofer Alfaro</h1>
+<h3 align="center">Full Stack Developer | Angular 19 · .NET 9 · Node.js 20 | GCP · Azure DevOps</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/cristofer-alfaro-8b81aa211/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=dtocjao&color=0e75b6&style=for-the-badge&label=VISITAS" />
+  <img src="https://komarev.com/ghpvc/?username=dtocjao&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS" />
 </p>
 
 ---
 
-## 🚀 Sobre mí
+## Sobre mi
 
-- 🚗 **placas.pe** — 223,189 visitas/mes · Rank #1,255 en Perú *(Angular 19 + .NET 9 + SQL Server)*
-- 🏢 **Plataforma B2B Mantis Apoyo** — Serverless GCP · 50+ clientes activos *(Angular 18 + Node.js 20)*
-- 🎓 Estudiante de Ingeniería de Software en UTP (9no ciclo)
-- 🌍 Lima, Perú
+Desarrollador Full Stack especializado en sistemas web escalables y plataformas cloud-native.
+
+Trabajo con Angular en el frontend y .NET 9 / Node.js en el backend, sobre infraestructura GCP con entregas continuas via Azure DevOps.
+
+Logros aplicando la metodología de ingeniería de software:
+
+- Reduje el tiempo de respuesta de APIs REST en un 60% implementando caching distribuido y optimización de consultas, logrando mantener alta disponibilidad bajo alto tráfico.
+- Acelere la entrega de funcionalidades en un 40% adoptando Clean Architecture y CQRS, reduciendo el acoplamiento entre módulos y facilitando pruebas unitarias.
+- Migré infraestructura monolítica a arquitectura serverless en GCP, reduciendo costos operativos y escalando la capacidad de atención de clientes de forma automática.
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 **Frontend**
 
@@ -48,7 +53,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=dtocjao&show_icons=true&theme=dark&hide_border=true&count_private=true" height="165" />
@@ -57,8 +62,8 @@
 
 ---
 
-## 📫 Contacto
+## Contacto
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/cristofer-alfaro-8b81aa211/)
-- 📧 catrrobert@gmail.com
-- 📍 Lima, Perú
+- LinkedIn: [cristofer-alfaro-8b81aa211](https://www.linkedin.com/in/cristofer-alfaro-8b81aa211/)
+- Email: catrrobert@gmail.com
+- Lima, Peru
