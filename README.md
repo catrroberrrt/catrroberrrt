@@ -11,7 +11,6 @@ Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y
 - 🏢 **SIIV · AAP**: plataforma de gestión vehicular (.NET 9 · Clean Architecture · CQRS · Angular 19)
 - ☁️ **Cloud**: AWS, GCP (Cloud Run, Firebase, BigQuery), CI/CD en Azure DevOps
 - 🤖 **IA aplicada**: MCP, AI Agents, RAG y automatización de procesos de negocio de punta a punta
-- 🎓 Ingeniería de Software, UTP (9.º ciclo)
 
 <a href="https://www.linkedin.com/in/cristofer-alfaro-8b81aa211/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
@@ -50,9 +49,9 @@ Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**autocad-mcp-server**](https://github.com/cristoferlabs/autocad-mcp-server) | Servidor MCP que deja a Claude dibujar planos y exportar DXF en AutoCAD | Python · MCP |
-| [**football-prediction-engine**](https://github.com/cristoferlabs/football-prediction-engine) | Predicción de partidos (Poisson + ELO + XGBoost), calibración, backtesting y agente en Telegram | Python · n8n · Supabase |
-| [**microinvest-api**](https://github.com/cristoferlabs/microinvest-api) · [**web**](https://github.com/cristoferlabs/microinvest-web) | Simulador de micro-inversiones con Clean Architecture y Strategy Pattern | Node · Prisma · Angular |
+| [**DraftMind MCP**](https://github.com/cristoferlabs/draftmind-mcp) | Servidor MCP que deja a Claude dibujar planos y exportar DXF en AutoCAD | Python · MCP |
+| [**PitchIQ**](https://github.com/cristoferlabs/pitchiq-engine) · [api](https://github.com/cristoferlabs/pitchiq-wc26-api) · [web](https://github.com/cristoferlabs/pitchiq-web) | Predicción de partidos (Poisson + ELO + XGBoost), calibración, backtesting, agente en Telegram y dashboard | Python · FastAPI · Next.js · Supabase |
+| [**CapitalFlow**](https://github.com/cristoferlabs/capitalflow-api) · [web](https://github.com/cristoferlabs/capitalflow-web) | Simulador de micro-inversiones con Clean Architecture y Strategy Pattern | Node · Prisma · Angular |
 | [**TarifaKit**](https://github.com/cristoferlabs/TarifaKit) | Calculadoras de tarifas freelance para Perú, México y Argentina, [en producción](https://tarifakit.mikelvra.com) | HTML · JS |
 
 ### 📈 Actividad
