@@ -1,69 +1,62 @@
-<h1 align="center">Cristofer Alfaro</h1>
-<h3 align="center">Full Stack Developer | Angular 19 · .NET 9 · Node.js 20 | GCP · Azure DevOps</h3>
+<table>
+<tr>
+<td width="62%" valign="top">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/cristofer-alfaro-8b81aa211/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=dtocjao&color=0e75b6&style=for-the-badge&label=PROFILE+VIEWS" />
+<sub><code>cristoferlabs / README.md</code></sub>
+
+## Hola, soy Cristofer 👋
+
+**Ingeniero Full Stack & AI Engineer** en Lima, Perú.
+
+Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y **Node.js**, y llevo la IA generativa a procesos reales: **servidores MCP**, **agentes con tool-use** y **automatizaciones con n8n** conectadas a Claude y OpenAI.
+
+- 🏢 **SIIV · AAP**: plataforma de gestión vehicular (.NET 9 · Clean Architecture · CQRS · Angular 19)
+- ☁️ **Cloud**: AWS, GCP (Cloud Run, Firebase, BigQuery), CI/CD en Azure DevOps
+- 🤖 **IA aplicada**: MCP, AI Agents, RAG y automatización de procesos de negocio de punta a punta
+- 🎓 Ingeniería de Software, UTP (9.º ciclo)
+
+<a href="https://www.linkedin.com/in/cristofer-alfaro-8b81aa211/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+</td>
+<td width="38%" valign="top">
+
+<img src="https://github-readme-stats.vercel.app/api?username=cristoferlabs&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" width="100%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristoferlabs&layout=compact&theme=github_dark&hide_border=true" width="100%" />
+
+</td>
+</tr>
+</table>
+
+### 🤖 IA y automatización
+
+| Área | Qué hago |
+|---|---|
+| **MCP (Model Context Protocol)** | Diseño servidores y clientes MCP que conectan LLMs con APIs, bases de datos y software de escritorio (p. ej. AutoCAD) |
+| **AI Agents** | Agentes que orquestan procesos de varios pasos con tool-use y salidas estructuradas |
+| **Automatización** | Workflows en n8n con Claude/OpenAI que operan 24/7 sobre CRM, BD y canales de mensajería |
+| **Interfaces conversacionales** | Consultas en lenguaje natural sobre datos, sin que el usuario escriba SQL |
+| **Desarrollo asistido por IA** | Claude Code, Skills y Cursor en el flujo diario: generación, refactor, revisión y QA |
+
+### 🛠️ Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=dotnet,cs,angular,ts,nodejs,express,java,spring,python,react,nextjs,tailwind&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,firebase,azure,docker,postgres,mysql,githubactions,git,postman,vscode,idea&theme=dark" />
 </p>
 
----
+**Arquitectura:** Clean Architecture · CQRS / MediatR · Microservicios · Serverless · Repository Pattern
+**Seguridad:** JWT · RBAC · CSRF / Antiforgery · integración REST y SOAP/WCF
 
-## Sobre mi
+### 🚀 Proyectos destacados
 
-Desarrollador Full Stack especializado en sistemas web escalables y plataformas cloud-native.
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**autocad-mcp-server**](https://github.com/cristoferlabs/autocad-mcp-server) | Servidor MCP que deja a Claude dibujar planos y exportar DXF en AutoCAD | Python · MCP |
+| [**football-prediction-engine**](https://github.com/cristoferlabs/football-prediction-engine) | Predicción de partidos (Poisson + ELO + XGBoost), calibración, backtesting y agente en Telegram | Python · n8n · Supabase |
+| [**microinvest-api**](https://github.com/cristoferlabs/microinvest-api) · [**web**](https://github.com/cristoferlabs/microinvest-web) | Simulador de micro-inversiones con Clean Architecture y Strategy Pattern | Node · Prisma · Angular |
+| [**TarifaKit**](https://github.com/cristoferlabs/TarifaKit) | Calculadoras de tarifas freelance para Perú, México y Argentina, [en producción](https://tarifakit.mikelvra.com) | HTML · JS |
 
-Trabajo con Angular en el frontend y .NET 9 / Node.js en el backend, sobre infraestructura GCP con entregas continuas via Azure DevOps.
+### 📈 Actividad
 
-Logros aplicando la metodología de ingeniería de software:
-
-- Reduje el tiempo de respuesta de APIs REST en un 60% implementando caching distribuido y optimización de consultas, logrando mantener alta disponibilidad bajo alto tráfico.
-- Acelere la entrega de funcionalidades en un 40% adoptando Clean Architecture y CQRS, reduciendo el acoplamiento entre módulos y facilitando pruebas unitarias.
-- Migré infraestructura monolítica a arquitectura serverless en GCP, reduciendo costos operativos y escalando la capacidad de atención de clientes de forma automática.
-
----
-
-## Stack Tecnológico
-
-**Frontend**
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Backend**
-
-![.NET](https://img.shields.io/badge/.NET_9-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js_20-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-
-**Cloud & DevOps**
-
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-**Base de datos**
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dtocjao&show_icons=true&theme=dark&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dtocjao&layout=compact&theme=dark&hide_border=true" height="165" />
-</p>
-
----
-
-## Contacto
-
-- LinkedIn: [cristofer-alfaro-8b81aa211](https://www.linkedin.com/in/cristofer-alfaro-8b81aa211/)
-- Email: catrrobert@gmail.com
-- Lima, Peru
+<img src="https://streak-stats.demolab.com?user=cristoferlabs&theme=github-dark-blue&hide_border=true" width="100%" />
