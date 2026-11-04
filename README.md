@@ -1,8 +1,6 @@
 <table>
 <tr>
-<td width="62%" valign="top">
-
-<sub><code>cristoferlabs / README.md</code></sub>
+<td width="60%" valign="top">
 
 ## Hola, soy Cristofer 👋
 
@@ -18,11 +16,10 @@ Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y
 <a href="https://www.linkedin.com/in/cristofer-alfaro-8b81aa211/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 </td>
-<td width="38%" valign="top">
+<td width="40%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=cristoferlabs&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" width="100%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristoferlabs&layout=compact&theme=github_dark&hide_border=true" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cristoferlabs&theme=github_dark" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cristoferlabs&theme=github_dark" width="100%" />
 
 </td>
 </tr>
@@ -46,6 +43,7 @@ Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y
 </p>
 
 **Arquitectura:** Clean Architecture · CQRS / MediatR · Microservicios · Serverless · Repository Pattern
+
 **Seguridad:** JWT · RBAC · CSRF / Antiforgery · integración REST y SOAP/WCF
 
 ### 🚀 Proyectos destacados
@@ -59,4 +57,4 @@ Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y
 
 ### 📈 Actividad
 
-<img src="https://streak-stats.demolab.com?user=cristoferlabs&theme=github-dark-blue&hide_border=true" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cristoferlabs&theme=github_dark" width="100%" />
