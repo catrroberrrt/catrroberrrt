@@ -17,8 +17,8 @@ Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y
 </td>
 <td width="40%" valign="top">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cristoferlabs&theme=github_dark" width="100%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cristoferlabs&theme=github_dark" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=catrroberrrt&theme=github_dark" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=catrroberrrt&theme=github_dark" width="100%" />
 
 </td>
 </tr>
@@ -56,4 +56,4 @@ Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y
 
 ### 📈 Actividad
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cristoferlabs&theme=github_dark" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=catrroberrrt&theme=github_dark" width="100%" />
