@@ -8,9 +8,9 @@
 
 Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y **Node.js**, y llevo la IA generativa a procesos reales: **servidores MCP**, **agentes con tool-use** y **automatizaciones con n8n** conectadas a Claude y OpenAI.
 
-- 🏢 **SIIV · AAP**: plataforma de gestión vehicular (.NET 9 · Clean Architecture · CQRS · Angular 19)
-- ☁️ **Cloud**: AWS, GCP (Cloud Run, Firebase, BigQuery), CI/CD en Azure DevOps
-- 🤖 **IA aplicada**: MCP, AI Agents, RAG y automatización de procesos de negocio de punta a punta
+-  **SIIV · AAP**: plataforma de gestión vehicular (.NET 9 · Clean Architecture · CQRS · Angular 19)
+- **Cloud**: AWS, GCP (Cloud Run, Firebase, BigQuery), CI/CD en Azure DevOps
+- **IA aplicada**: MCP, AI Agents, RAG y automatización de procesos de negocio de punta a punta
 
 <a href="https://www.linkedin.com/in/cristofer-alfaro-8b81aa211/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
@@ -45,7 +45,7 @@ Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y
 
 **Seguridad:** JWT · RBAC · CSRF / Antiforgery · integración REST y SOAP/WCF
 
-### 🚀 Proyectos destacados
+###  Proyectos destacados
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
@@ -54,6 +54,6 @@ Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y
 | [**CapitalFlow**](https://github.com/catrroberrrt/capitalflow-api) · [web](https://github.com/catrroberrrt/capitalflow-web) | Simulador de micro-inversiones con Clean Architecture y Strategy Pattern | Node · Prisma · Angular |
 | [**TarifaKit**](https://github.com/catrroberrrt/TarifaKit) | Calculadoras de tarifas freelance para Perú, México y Argentina, [en producción](https://tarifakit.mikelvra.com) | HTML · JS |
 
-### 📈 Actividad
+###  Actividad
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=catrroberrrt&theme=github_dark" width="100%" />
