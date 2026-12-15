@@ -55,15 +55,11 @@ Construyo sistemas empresariales y financieros con **NestJS / TypeScript**, **.N
 | [**CapitalFlow**](https://github.com/catrroberrrt/capitalflow-api) · [web](https://github.com/catrroberrrt/capitalflow-web) | Simulador de micro-inversiones con Clean Architecture y Strategy Pattern | Node · Prisma · Angular |
 | [**TarifaKit**](https://github.com/catrroberrrt/TarifaKit) | Calculadoras de tarifas freelance para Perú, México y Argentina, [en producción](https://tarifakit.mikelvra.com) | HTML · JS |
 
-<!-- Activar cuando el repo case-studies sea público (y fijarlo en "Pinned"):
-
 ###  Casos de estudio
 
 | Caso | Descripción | Stack |
 |---|---|---|
 | [**ERP para una distribuidora de repuestos**](https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos) | Stock por empresa y almacén (kardex), ventas, comprobantes y cobranzas en una sola aplicación. Capturas con datos de ejemplo y diagramas. | NestJS · Angular · PostgreSQL · TypeScript |
-
--->
 
 ###  Actividad
 
