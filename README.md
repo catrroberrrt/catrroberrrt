@@ -24,7 +24,7 @@ Construyo sistemas empresariales en producción con **.NET 9**, **Angular 19** y
 </tr>
 </table>
 
-### 🤖 IA y automatización
+###  IA y automatización
 
 | Área | Qué hago |
 |---|---|
