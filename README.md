@@ -25,6 +25,18 @@ Construyo sistemas empresariales y financieros con **NestJS / TypeScript**, **.N
 </tr>
 </table>
 
+### 🧩 Caso de estudio · ERP para una distribuidora de repuestos
+
+Stock por empresa y almacén (kardex), ventas, comprobantes y cobranzas en **una sola aplicación**. NestJS · Angular · PostgreSQL · TypeScript. Capturas con los datos confidenciales difuminados. [Ver el caso completo →](https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos)
+
+<p align="center">
+<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/01-pedidos-de-venta.png" width="49%" alt="Pedidos de venta" /></a>
+<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/02-comprobantes-electronicos.png" width="49%" alt="Comprobantes electrónicos" /></a>
+<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/03-perfiles-y-permisos.png" width="49%" alt="Perfiles y permisos" /></a>
+<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/04-documentos-por-cobrar.png" width="49%" alt="Documentos por cobrar" /></a>
+</p>
+
+
 ###  IA y automatización
 
 | Área | Qué hago |
@@ -54,12 +66,6 @@ Construyo sistemas empresariales y financieros con **NestJS / TypeScript**, **.N
 | [**PitchIQ**](https://github.com/catrroberrrt/pitchiq-engine) · [api](https://github.com/catrroberrrt/pitchiq-wc26-api) · [web](https://github.com/catrroberrrt/pitchiq-web) | Predicción de partidos (Poisson + ELO + XGBoost), calibración, backtesting, agente en Telegram y dashboard | Python · FastAPI · Next.js · Supabase |
 | [**CapitalFlow**](https://github.com/catrroberrrt/capitalflow-api) · [web](https://github.com/catrroberrrt/capitalflow-web) | Simulador de micro-inversiones con Clean Architecture y Strategy Pattern | Node · Prisma · Angular |
 | [**TarifaKit**](https://github.com/catrroberrrt/TarifaKit) | Calculadoras de tarifas freelance para Perú, México y Argentina, [en producción](https://tarifakit.mikelvra.com) | HTML · JS |
-
-###  Casos de estudio
-
-| Caso | Descripción | Stack |
-|---|---|---|
-| [**ERP para una distribuidora de repuestos**](https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos) | Stock por empresa y almacén (kardex), ventas, comprobantes y cobranzas en una sola aplicación. Capturas con datos de ejemplo y diagramas. | NestJS · Angular · PostgreSQL · TypeScript |
 
 ###  Actividad
 
