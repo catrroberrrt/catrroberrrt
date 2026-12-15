@@ -32,8 +32,8 @@ Stock por empresa y almacén (kardex), ventas, comprobantes y cobranzas en **una
 <p align="center">
 <a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/07-pedidos-de-venta.png" width="49%" alt="Pedidos de venta" /></a>
 <a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/08-detalle-de-pedido.png" width="49%" alt="Detalle de pedido" /></a>
-<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/02-perfiles-y-permisos.png" width="49%" alt="Perfiles y permisos" /></a>
-<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/03-motivos-de-movimiento.png" width="49%" alt="Motivos de movimiento del kardex" /></a>
+<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/12-comprobantes-electronicos.png" width="49%" alt="Comprobantes electrónicos" /></a>
+<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/10-perfiles-detalle.png" width="49%" alt="Perfiles y permisos" /></a>
 </p>
 
 
