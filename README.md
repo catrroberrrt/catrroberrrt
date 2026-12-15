@@ -27,13 +27,13 @@ Construyo sistemas empresariales y financieros con **NestJS / TypeScript**, **.N
 
 ### 🧩 Caso de estudio · ERP para una distribuidora de repuestos
 
-Stock por empresa y almacén (kardex), ventas, comprobantes y cobranzas en **una sola aplicación**. NestJS · Angular · PostgreSQL · TypeScript. Capturas con los datos confidenciales difuminados. [Ver el caso completo →](https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos)
+Stock por empresa y almacén (kardex), ventas, comprobantes y cobranzas en **una sola aplicación**. NestJS · Angular · PostgreSQL · TypeScript. Capturas del sistema con la marca difuminada. [Ver el caso completo →](https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos)
 
 <p align="center">
-<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/01-pedidos-de-venta.png" width="49%" alt="Pedidos de venta" /></a>
-<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/02-comprobantes-electronicos.png" width="49%" alt="Comprobantes electrónicos" /></a>
-<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/03-perfiles-y-permisos.png" width="49%" alt="Perfiles y permisos" /></a>
-<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/04-documentos-por-cobrar.png" width="49%" alt="Documentos por cobrar" /></a>
+<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/01-parametros.png" width="49%" alt="Parámetros del sistema" /></a>
+<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/02-perfiles-y-permisos.png" width="49%" alt="Perfiles y permisos" /></a>
+<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/03-motivos-de-movimiento.png" width="49%" alt="Motivos de movimiento del kardex" /></a>
+<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/04-grupos-de-articulos.png" width="49%" alt="Grupos de artículos" /></a>
 </p>
 
 
