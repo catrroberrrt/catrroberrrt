@@ -13,7 +13,7 @@ Construyo sistemas empresariales y financieros con **NestJS / TypeScript**, **.N
 - **Cloud**: AWS, GCP (Cloud Run, Firebase, BigQuery), CI/CD en Azure DevOps y GitHub Actions
 - **IA aplicada**: MCP, AI Agents, RAG y automatización de procesos de negocio de punta a punta
 
-<a href="https://www.linkedin.com/in/cristofer-alfaro-8b81aa211/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/cristofer-alfaro/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 </td>
 <td width="40%" valign="top">
