@@ -25,18 +25,6 @@ Construyo sistemas empresariales y financieros con **NestJS / TypeScript**, **.N
 </tr>
 </table>
 
-### 🧩 Caso de estudio · ERP para una distribuidora de repuestos
-
-Stock por empresa y almacén (kardex), ventas, comprobantes y cobranzas en **una sola aplicación**. NestJS · Angular · PostgreSQL · TypeScript. Capturas del sistema con la marca difuminada. [Ver el caso completo →](https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos)
-
-<p align="center">
-<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/07-pedidos-de-venta.png" width="49%" alt="Pedidos de venta" /></a>
-<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/08-detalle-de-pedido.png" width="49%" alt="Detalle de pedido" /></a>
-<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/12-comprobantes-electronicos.png" width="49%" alt="Comprobantes electrónicos" /></a>
-<a href="https://github.com/catrroberrrt/case-studies/tree/main/casos/01-erp-distribuidora-repuestos"><img src="https://raw.githubusercontent.com/catrroberrrt/case-studies/main/casos/01-erp-distribuidora-repuestos/imagenes/10-perfiles-detalle.png" width="49%" alt="Perfiles y permisos" /></a>
-</p>
-
-
 ###  IA y automatización
 
 | Área | Qué hago |
